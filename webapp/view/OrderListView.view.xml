@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mvc:View xmlns:mvc="sap.ui.core.mvc"
+  xmlns="sap.m"
+  xmlns:layout="sap.ui.layout"
+  xmlns:form="sap.ui.layout.form"
+  xmlns:core="sap.ui.core"
+  xmlns:richtexteditor="sap.ui.richtexteditor"
+  xmlns:viz="sap.viz.ui5"
+  controllerName="preview.app.controller.OrderListView"
+  displayBlock="true">
+  <Page title="OrderListView" enableScrolling="true">
+    <content>
+      <Title id="title_f8izc6r6" text="SAPUI5 App"/>
+      <Text id="layoutdata_4lyidzpg"/>
+      <form:SimpleForm id="SearchFormContainer">
+        <form:content>
+          <!-- Empty SimpleForm content -->
+        </form:content>
+      </form:SimpleForm>
+      <form:SimpleForm id="FilterFormContainer" title="Filter">
+        <form:content>
+          <!-- Empty SimpleForm content -->
+        </form:content>
+      </form:SimpleForm>
+      <Table id="orderTable">
+        <items>
+          <ColumnListItem>
+                <cells>
+                        <Text text="Sample Data"/>
+                </cells>
+          </ColumnListItem>
+        </items>
+      </Table>
+    </content>
+  </Page>
+</mvc:View>
